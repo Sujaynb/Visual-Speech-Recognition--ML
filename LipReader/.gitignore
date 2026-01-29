@@ -23,3 +23,5 @@ checkpoints/
 *.pt
 *.h5
 *.ckpt
+strip_comments.py
+
