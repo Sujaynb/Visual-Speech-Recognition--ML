@@ -25,3 +25,7 @@ checkpoints/
 *.ckpt
 strip_comments.py
 
+*.log
+*.tmp
+.idea/
+.vscode/
