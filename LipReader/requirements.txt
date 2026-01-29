@@ -1,0 +1,11 @@
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+numpy==1.26.4
+tqdm==4.66.4
+scikit-learn==1.5.2
+matplotlib==3.10.7
+absl-py==2.3.1
+pyttsx3==2.90
